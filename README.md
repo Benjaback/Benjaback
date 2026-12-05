@@ -63,7 +63,7 @@ Me gusta aprender nuevas tecnologías y desarrollar proyectos que mejoren mis ha
         <p>portfolio</p>
         <p>
           <a href="https://github.com/Benjaback/Portafolio.git" target="_blank"><img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" /></a>
-          <a href="https://dario-villanueva.vercel.app/#contacto" target="_blank"><img src="https://img.shields.io/badge/Portfolio-Visitar-0070F3?style=for-the-badge&logo=vercel&logoColor=white" alt="Visitar portfolio" /></a>
+          <a href="https://dario-villanueva.vercel.app" target="_blank"><img src="https://img.shields.io/badge/Portfolio-Visitar-0070F3?style=for-the-badge&logo=vercel&logoColor=white" alt="Visitar portfolio" /></a>
         </p>
       </td>
     </tr>
