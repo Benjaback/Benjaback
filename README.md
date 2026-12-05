@@ -56,7 +56,7 @@ Me gusta aprender nuevas tecnologías y desarrollar proyectos que mejoren mis ha
         </p>
       </td>
       <td align="center">
-        <a href="https://github.com/Benjaback/Portfolio.git">
+        <a href="https://dario-villanueva.vercel.app/#contacto" target="_blank">
           <img src="images/portafolio.png" width="450" alt="Portfolio" />
         </a>
         <br />
