@@ -61,7 +61,7 @@ Me gusta aprender nuevas tecnologías y desarrollar proyectos que mejoren mis ha
         <br />
         <p>portfolio</p>
         <p>
-          <a href="https://github.com/Benjaback/Portfolio.git" target="_blank"><img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" /></a>
+          <a href="https://github.com/Benjaback/Portafolio.git" target="_blank"><img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" /></a>
         </p>
       </td>
     </tr>
